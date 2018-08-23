@@ -4,6 +4,6 @@
 * npm install
 
 ## Run
-* node ServMain <1>
+`node ServMain <1>`
 
 any additional argument is just used as DEBUG switch to enable output of requests and response events to console
