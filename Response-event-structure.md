@@ -5,4 +5,4 @@ context:'auth|system|chat|game',
 func:'',
 arg:string|obj,
 user:''
-}`
+}
