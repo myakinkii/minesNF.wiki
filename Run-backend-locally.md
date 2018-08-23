@@ -8,5 +8,4 @@
 
 any additional argument is just used as DEBUG switch to enable output of requests and response events to console
 
-![Like this](/images/dbg.png)
-[[/images/dbg.png|ALT TEXT]]
+[[/images/dbg.png|Like this]]
