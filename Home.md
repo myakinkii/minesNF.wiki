@@ -1,3 +1,4 @@
 Welcome to the minesNF wiki!
+Here is some stuff regarding this old shit.
 
-[how to run backend](HowToRun)
+[How do I even run this old shit?](Run backend locally)
