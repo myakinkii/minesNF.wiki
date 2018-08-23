@@ -1,6 +1,9 @@
 Describe event attributes and stuff
+
 `{
-context:''
-fuction:''
-arg:''
+dst:'client|party|all',
+context:'auth|system|chat|game',
+func:'',
+arg:string|obj,
+user:''
 }`
