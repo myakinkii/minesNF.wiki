@@ -22,3 +22,4 @@ arg:string|obj,
 * system  - system messages in chat
 
 ### func - event function to actually name an event action
+in classic web client it was used as a part of an event handler function name
