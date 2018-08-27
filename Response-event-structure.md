@@ -2,9 +2,9 @@
 Describe event attributes and stuff  
 ```
 {
-dst:'client|everyone|party',
-context:'auth|chat|game|system',
-func:'',
+dst:'client|everyone|party', - mandatory
+context:'auth|chat|game|system', - mandatory
+func:'', - mandatory
 arg:string|obj,
 [usr:'',]
 [partyId:'']
