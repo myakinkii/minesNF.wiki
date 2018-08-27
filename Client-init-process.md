@@ -11,4 +11,4 @@ Init is done magically with nowjs -> uses express' sessions?
 ## Tcp client
 tcp client inits itself with `/iam` command with optional hash parameter of a locally stored session
 
-It must be the first command to be sent from the client to register as user
+It must be the first command to be sent from the client to register itself as a user or to restore session
