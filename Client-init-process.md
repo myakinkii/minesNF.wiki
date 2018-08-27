@@ -1,4 +1,4 @@
-##Client init process
+# Client init process
 
 Both classic web client and tcp client support user reconnect
 That means users can, for example, continue a game they started after app has been restarted
