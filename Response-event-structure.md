@@ -1,5 +1,4 @@
-### WIP
-Describe event attributes and stuff  
+### Describe event attributes and stuff  
 ```
 {
 dst:'client|everyone|party', -> mandatory
