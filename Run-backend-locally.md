@@ -1,5 +1,6 @@
 ## Setup
 **tested with node v6x, no mongo required to run**
+
 **was unable to run with newer version of node (8 or later)**
 * clone repo
 * cd to minesNF
