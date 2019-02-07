@@ -6,6 +6,22 @@
 * cd to minesNF
 * npm install
 
+### Clean ubuntu 14.04.5 LTS setup (digital ocean droplet)
+`
+#!/bin/bash
+sudo apt-get update
+sudo apt-get install build-essential
+
+curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
+sudo apt-get install -y nodejs
+
+apt-get install git
+git clone https://github.com/myakinkii/minesNF.git
+
+cd minesNF/
+npm install
+`
+
 ## Run
 `node ServMain`
 
