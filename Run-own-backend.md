@@ -37,5 +37,10 @@ script
 end script
 ```
 
+Reboot after adding the config.
+
+This must be enough to be able to connect to your server via the app.
+You can also see the old (and ugly ui) at `http://your_hostname_or_ipaddress:8080`
+
 ## Add new UI to server
 
