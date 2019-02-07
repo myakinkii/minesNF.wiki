@@ -32,6 +32,8 @@ stop on shutdown
 respawn
 respawn limit 99 5
 
+# Customize port if you want
+# env HTTPPORT=80
 script
     exec /usr/bin/node /root/minesNF/ServMain.js >> /var/log/node.log 2>&1
 end script
