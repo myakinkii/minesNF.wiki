@@ -47,3 +47,10 @@ You can also see the old (and ugly ui) at `http://your_hostname_or_ipaddress:808
 
 ## Add new UI to server
 
+Assuming we are in the same dir where minesNF backend was cloned into:
+
+```
+git clone https://github.com/myakinkii/ui5client.git
+cd minesNF/client/
+ln -s ../../ui5client/webapp ui5
+```
