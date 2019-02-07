@@ -6,7 +6,7 @@ sudo apt-get install build-essential -y
 curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
 sudo apt-get install -y nodejs
 
-apt-get install git
+apt-get install git -y
 git clone https://github.com/myakinkii/minesNF.git
 
 cd minesNF/
