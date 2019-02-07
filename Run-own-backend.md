@@ -1,6 +1,5 @@
 ## Clean ubuntu 14.04.5 LTS setup (digital ocean droplet)
 ```
-
 sudo apt-get update
 sudo apt-get install build-essential
 
