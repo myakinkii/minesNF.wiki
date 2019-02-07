@@ -7,7 +7,7 @@
 * npm install
 
 ### Clean ubuntu 14.04.5 LTS setup (digital ocean droplet)
-`
+```
 #!/bin/bash
 sudo apt-get update
 sudo apt-get install build-essential
@@ -20,7 +20,7 @@ git clone https://github.com/myakinkii/minesNF.git
 
 cd minesNF/
 npm install
-`
+```
 
 ## Run
 `node ServMain`
