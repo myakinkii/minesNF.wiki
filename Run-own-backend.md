@@ -42,8 +42,9 @@ end script
 
 Reboot after adding the config.
 
+You can verify it is working by going to the old ui at `http://your_hostname_or_ipaddress:8080`
+
 This must be enough to be able to connect to your server via the app.
-You can also see the old (and ugly ui) at `http://your_hostname_or_ipaddress:8080`
 
 ## Add new UI to server
 
