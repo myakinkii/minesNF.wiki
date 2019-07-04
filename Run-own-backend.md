@@ -56,7 +56,7 @@ This must be enough to be able to connect to your server via the app.
 
 ### Add new UI to server
 
-Assuming we are in the same dir where minesNF backend was cloned into:
+Assuming we are in the same dir where minesNF backend was cloned into (not inside minesNF dir):
 
 ```
 npm install -g browserify
