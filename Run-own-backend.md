@@ -18,7 +18,12 @@ cd minesNF/
 npm install
 ```
 
-### Add a service config (for eligible os)
+### Run it from console
+```
+node ServMain
+```
+
+### OR Add a service config (for eligible os)
 As I do not care much about security of this stuff all this can be done as local root.
 
 After this we even can put upstart script to `/etc/init` to run the shit
