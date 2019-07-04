@@ -1,3 +1,5 @@
+# NB:Obsolete page
+
 ## Setup
 **tested with node v6x, no mongo required to run**
 
