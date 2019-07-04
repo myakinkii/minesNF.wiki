@@ -1,6 +1,6 @@
-#Somehow get nodejs>8.x and git
+## Somehow get nodejs>8.x and git any way you like
 
-## For example, here's clean ubuntu 14.04.5 LTS setup (digital ocean droplet) that I configured to support legacy backend
+### For example, here's clean ubuntu 14.04.5 LTS setup (digital ocean droplet) that I configured to support legacy backend
 ```
 sudo apt-get update
 sudo apt-get install build-essential -y
@@ -18,7 +18,7 @@ cd minesNF/
 npm install
 ```
 
-## Add a service config
+### Add a service config
 As I do not care much about security of this stuff all this can be done as local root.
 
 After this we even can put upstart script to `/etc/init` to run the shit
@@ -49,7 +49,7 @@ You can verify it is working by going to the old ui at `http://your_hostname_or_
 
 This must be enough to be able to connect to your server via the app.
 
-## Add new UI to server
+### Add new UI to server
 
 Assuming we are in the same dir where minesNF backend was cloned into:
 
