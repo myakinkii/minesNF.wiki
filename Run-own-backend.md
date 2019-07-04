@@ -1,20 +1,24 @@
-## Clean ubuntu 14.04.5 LTS setup (digital ocean droplet)
+#Somehow get nodejs>8.x and git
+
+## For example, here's clean ubuntu 14.04.5 LTS setup (digital ocean droplet) that I configured to support legacy backend
 ```
 sudo apt-get update
 sudo apt-get install build-essential -y
 
-curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
+curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
 sudo apt-get install -y nodejs
+```
 
 apt-get install git -y
-git clone https://github.com/myakinkii/minesNF.git
 
+## Actually clone and install backend
+```
+git clone https://github.com/myakinkii/minesNF.git
 cd minesNF/
 npm install
 ```
 
-This installs even node v4.9.1 as for some reasons instead of version 6 I got 8
-
+## Add a service config
 As I do not care much about security of this stuff all this can be done as local root.
 
 After this we even can put upstart script to `/etc/init` to run the shit
@@ -50,7 +54,9 @@ This must be enough to be able to connect to your server via the app.
 Assuming we are in the same dir where minesNF backend was cloned into:
 
 ```
+npm install -g browserify
 git clone https://github.com/myakinkii/ui5client.git
-cd minesNF/client/
-ln -s ../../ui5client/webapp ui5
+cd minesNF
+browserify Modes.js --standalone minesNF > ../ui5client/webapp/lib/minesNF.js
+ln -s ../ui5client/webapp ui5
 ```
